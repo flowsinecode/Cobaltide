@@ -1,0 +1,22 @@
+## Currently, I am not use `os` and `subprocess` to run code file because of antivirus
+## So I installed more backend module from pip
+## Simply install it by run `pip install -r requirements.txt`
+
+# Frontend
+customtkinter # Main UI
+CTkCodeBoxPlus # Codebox UI
+CTkMenuBarPlus # Menu bar UI
+
+# Backend
+jupyter_client # Runner
+ipykernel # Runner
+jedi # Code recommendation
+pyflakes # Error detector
+black # Format code
+pygments # Color code (CTkCodeBoxPlus have built-in)
+watchdog # Changes detector
+send2trash # Delete (send into Recycle bin)
+dulwich # git
+platformdirs # App data
+pywinpty; sys_platform == "win32" # Terminal (Windows)
+ptyprocess; sys_platform != "win32" # Terminal (macOS and Linux)
